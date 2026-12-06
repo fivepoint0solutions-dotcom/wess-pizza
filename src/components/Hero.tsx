@@ -5,7 +5,6 @@ export default function Hero() {
   const s = useOpenStatus()
   return (
     <div className="hero-bg">
-      {[1,2,3,4,5,6,7].map(n => <i key={n} className={`pep p${n}`} aria-hidden="true" />)}
     <section className="hero">
       <Reveal className="hero-copy">
         <p className={`status ${s ? (s.open ? 'open' : 'closed') : ''}`}><i /><span>{s?.text ?? 'Takeout pizza in Cold Lake'}</span></p>
