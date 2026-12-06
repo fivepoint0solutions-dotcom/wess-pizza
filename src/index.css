@@ -256,3 +256,4 @@ h1 em{background:none;animation:none;-webkit-background-clip:border-box;backgrou
 
 .ww{margin-right:.26em}.ww:last-child{margin-right:0}
 .lockup b .ww{margin-right:.2em}
+html,body{overflow-x:clip}main{overflow-x:clip}
