@@ -22,3 +22,4 @@ export const bySlug = Object.fromEntries(MENU.map(m => [m.slug, m])) as Record<s
 export const altText = (m: Item) => `${m.name} pizza on a round board — ${m.desc.toLowerCase()}`
 // Cold Lake opening hours, Mountain time. 0 = Sunday.
 export const HOURS: Record<number, [number, number]> = { 0: [14, 20], 1: [14, 21], 2: [14, 21], 3: [14, 21], 4: [14, 21], 5: [14, 21], 6: [14, 22] }
+export const IMG = import.meta.env.BASE_URL + 'img/'
