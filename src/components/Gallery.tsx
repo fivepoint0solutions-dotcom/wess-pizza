@@ -1,5 +1,5 @@
 import { CSSProperties } from 'react'
-import { GALLERY, bySlug, altText } from '../data'
+import { GALLERY, bySlug, altText, IMG } from '../data'
 import Reveal from './Reveal'
 import { useReveal } from '../hooks'
 
@@ -7,7 +7,7 @@ function Card({ slug, i, onOpen }: { slug: string; i: number; onOpen: (s: string
   const m = bySlug[slug]; const ref = useReveal<HTMLButtonElement>()
   return (
     <button ref={ref} className={`card${i === 0 ? ' big' : ''}`} style={{ '--d': `${(i % 4) * 0.07}s` } as CSSProperties} onClick={() => onOpen(slug)} aria-label={`Enlarge ${m.name}`}>
-      <img src={`/img/${slug}.jpg`} width={1000} height={800} loading={i < 4 ? 'eager' : 'lazy'} alt={altText(m)} />
+      <img src={`${IMG}${slug}.jpg`} width={1000} height={800} loading={i < 4 ? 'eager' : 'lazy'} alt={altText(m)} />
       <span className="mag">⤢</span>
       <span className="cap">{m.name}<small>{m.desc}</small></span>
     </button>

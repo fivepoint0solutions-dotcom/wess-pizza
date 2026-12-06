@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, MouseEvent, TouchEvent } from 'react'
-import { GALLERY, bySlug, altText } from '../data'
+import { GALLERY, bySlug, altText, IMG } from '../data'
 
 export default function Lightbox({ slug, onClose, onChange }: { slug: string | null; onClose: () => void; onChange: (s: string) => void }) {
   const [zoom, setZoom] = useState(false)
@@ -23,7 +23,7 @@ export default function Lightbox({ slug, onClose, onChange }: { slug: string | n
       <button className="lb-n prev" aria-label="Previous" onClick={() => go(-1)}>‹</button>
       <figure>
         <div ref={art} className={`lb-art${zoom ? ' z' : ''}`} onClick={e => { origin(e); setZoom(z => !z) }} onMouseMove={e => zoom && origin(e)}>
-          <img src={`/img/${slug}.jpg`} alt={altText(m)} />
+          <img src={`${IMG}${slug}.jpg`} alt={altText(m)} />
         </div>
         <figcaption>{m.name} <span className="lbp">${m.price} for two</span><small>{m.note ?? m.desc}</small></figcaption>
       </figure>

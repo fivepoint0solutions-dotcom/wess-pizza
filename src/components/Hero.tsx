@@ -1,4 +1,4 @@
-import { TEL, PHONE } from '../data'
+import { TEL, PHONE, IMG } from '../data'
 import { useOpenStatus } from '../hooks'
 import Reveal from './Reveal'
 export default function Hero() {
@@ -17,7 +17,7 @@ export default function Hero() {
         <p className="where">In the Back Alley · 5111 50 Ave, Cold Lake</p>
       </Reveal>
       <Reveal className="hero-logo" delay={0.15}>
-        <img src="/img/logo.jpg" width={1080} height={1077} alt="Wes's Pizza logo: a smiling chef in a black hat holding a pepperoni pizza. Where fresh is always better. In the Back Alley. 780-661-2088" />
+        <img src={`${IMG}logo.jpg`} width={1080} height={1077} alt="Wes's Pizza logo: a smiling chef in a black hat holding a pepperoni pizza. Where fresh is always better. In the Back Alley. 780-661-2088" />
       </Reveal>
     </section>
   )

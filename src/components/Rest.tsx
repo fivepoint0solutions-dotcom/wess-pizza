@@ -1,11 +1,11 @@
-import { HOURS, TEL, PHONE } from '../data'
+import { HOURS, TEL, PHONE, IMG } from '../data'
 import { useOpenStatus } from '../hooks'
 import Reveal from './Reveal'
 
 export function Pierogi() {
   return (
     <Reveal className="wrap pierogi">
-      <div className="pier-art"><img src="/img/pierogies.jpg" width={1000} height={800} loading="lazy" alt="Pierogies on a patterned blue plate with a dollop of sour cream" /></div>
+      <div className="pier-art"><img src={`${IMG}pierogies.jpg`} width={1000} height={800} loading="lazy" alt="Pierogies on a patterned blue plate with a dollop of sour cream" /></div>
       <div>
         <h2>Frozen Pizza Pierogies</h2>
         <p className="price">$20 <small>for 12</small></p>
