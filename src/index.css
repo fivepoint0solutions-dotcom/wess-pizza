@@ -257,3 +257,5 @@ h1 em{background:none;animation:none;-webkit-background-clip:border-box;backgrou
 .ww{margin-right:.26em}.ww:last-child{margin-right:0}
 .lockup b .ww{margin-right:.2em}
 html,body{overflow-x:clip}main{overflow-x:clip}
+footer .credit{margin-top:18px;padding-top:14px;border-top:1px dashed #ffffff66;font-size:13px;opacity:.9;letter-spacing:.02em}
+footer .credit a{text-decoration:underline;text-underline-offset:3px}footer .credit a:hover{opacity:.75}

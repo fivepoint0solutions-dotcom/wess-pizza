@@ -50,6 +50,7 @@ export function Footer() {
     <footer>
       <p><b>Thank you for supporting Wes's Pizza!</b></p>
       <p>5111 50 Ave, Cold Lake, Alberta · Takeout · Delivery through Uber Eats · In the Back Alley · <a href={TEL}>{PHONE}</a></p>
+      <p className="credit">Design &amp; development by <a href="https://fivepoint0solutions.com" target="_blank" rel="noopener">Five Point O Solutions</a> · <a href="https://fivepoint0solutions.com" target="_blank" rel="noopener">fivepoint0solutions.com</a> · <a href="mailto:fivepoint0solutions@gmail.com">fivepoint0solutions@gmail.com</a></p>
     </footer>
   )
 }
