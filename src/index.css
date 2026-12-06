@@ -141,3 +141,70 @@ footer{background:var(--red);color:#fff;text-align:center;padding:36px 20px 40px
 }
 @media (min-width:861px){.sticky{display:none}}
 @media (max-width:420px){.top nav{display:none}.top-in{padding:10px 16px}.cta .btn{width:100%}}
+
+/* ===== flair layer: moving gradients, script type, motion ===== */
+:root{--script:'Lobster Two','Brush Script MT',cursive;--flow:linear-gradient(120deg,#d92323,#ff4a2e,#a30f0f,#e8281f,#d92323)}
+@keyframes flow{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-22px) rotate(calc(var(--r,0deg) + 8deg))}}
+@keyframes slide{to{background-position:44px 0}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes shine{to{transform:translateX(260%) skewX(-20deg)}}
+.progress{position:fixed;inset:0 0 auto;height:5px;z-index:60;transform-origin:0 50%;transform:scaleX(var(--sp,0));background:linear-gradient(90deg,#fff,#ff4a2e,#d92323,#17171a);background-size:300% 100%;animation:flow 3s linear infinite}
+/* red surfaces flow */
+.top,.after-menu,footer,.btn-red,.tag,.deal-badge,.menu li b small{background:var(--flow);background-size:320% 320%;animation:flow 9s ease infinite}
+.btn-red:hover{background:var(--flow);background-size:320% 320%}
+.deal,.visit{background:linear-gradient(125deg,#17171a,#4a0c0c,#17171a,#7a1212,#17171a);background-size:340% 340%;animation:flow 14s ease infinite}
+.checker{background-image:conic-gradient(var(--red) 25%,#fff 0 50%,var(--red) 0 75%,#fff 0);animation:slide 2.5s linear infinite}
+/* script type */
+.brand{font-family:var(--script);font-style:italic;text-transform:none;font-size:36px;letter-spacing:.01em;text-shadow:0 3px 0 #0003}
+.brand span{border:0}
+h1{font-family:var(--script);font-style:italic;text-transform:none;font-weight:700;line-height:.82;letter-spacing:0;font-size:clamp(84px,14vw,170px);margin:20px 0 26px;transform:rotate(-3deg);transform-origin:0 100%;filter:drop-shadow(5px 6px 0 #17171a22)}
+h1 em{display:block;padding-left:.35em;background:var(--flow);background-size:300% 300%;animation:flow 6s ease infinite;-webkit-background-clip:text;background-clip:text;color:transparent}
+.head h2,.pierogi h2,.visit h2,.deal h2,.after-menu h3,.visit h3{font-family:var(--script);font-style:italic;text-transform:none;font-weight:700;letter-spacing:0}
+.head h2,.pierogi h2{font-size:clamp(58px,9vw,104px);line-height:.95;background:linear-gradient(100deg,#17171a 10%,#d92323 45%,#ff4a2e 60%,#17171a 90%);background-size:250% 100%;animation:flow 7s ease infinite;-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .1em .08em 0;display:inline-block}
+.head h2::after{height:10px;width:140px;background:var(--flow);background-size:300% 300%;animation:flow 4s ease infinite;border-radius:6px;transform:skewX(-20deg)}
+.visit h2{font-size:clamp(58px,9vw,100px);line-height:.95}
+.deal h2{font-size:clamp(40px,6vw,64px);line-height:1}
+.after-menu h3{font-size:68px;line-height:.9}
+.deal-badge{font-family:var(--script);font-style:italic;text-transform:none;font-size:68px;padding:10px 28px 18px}
+.menu .pr{background:var(--flow);background-size:300% 300%;animation:flow 6s ease infinite;-webkit-background-clip:text;background-clip:text;color:transparent;font-size:36px}
+.menu li:hover b{color:var(--red)}
+.tag{font-family:var(--script);font-style:italic;text-transform:none;letter-spacing:.01em;font-size:clamp(26px,3.6vw,38px);padding:12px 26px 16px}
+.card .cap,.lb figcaption{font-family:var(--script);font-style:italic;text-transform:none;font-weight:700;font-size:30px;letter-spacing:0}
+.card.big .cap{font-size:52px}
+.price{font-family:var(--script);font-style:italic;font-weight:700;font-size:84px}
+.addr{font-family:var(--script);font-style:italic;text-transform:none;font-size:38px;font-weight:700}
+footer b{font-family:var(--script);font-style:italic;text-transform:none;font-size:36px;font-weight:700}
+/* buttons */
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(90deg,transparent,#ffffff77,transparent);transform:skewX(-20deg);animation:shine 3.4s ease-in-out infinite}
+.btn-line::after,.btn-dark::after{display:none}
+.btn-red{animation:flow 9s ease infinite,btnpulse 2.6s ease-in-out infinite}
+@keyframes btnpulse{50%{box-shadow:0 8px 34px #d92323aa}}
+/* hero scene */
+.hero-bg{position:relative;overflow:hidden;background:radial-gradient(60% 70% at 85% 30%,#ff4a2e22,transparent 70%),radial-gradient(50% 60% at 5% 90%,#d9232322,transparent 70%),linear-gradient(135deg,#fff,#fff1ec,#fff,#ffe3dc);background-size:100% 100%,100% 100%,300% 300%;animation:flow 16s ease infinite}
+.hero{position:relative;z-index:1}
+.pep{position:absolute;border-radius:50%;z-index:0;pointer-events:none;background:radial-gradient(circle at 30% 30%,#ff5a45,#d92323 55%,#8e1010);box-shadow:inset 0 0 0 4px #ffffff22,0 12px 24px #8e101033;animation:floaty 7s ease-in-out infinite;--r:0deg;opacity:.9}
+.pep::before,.pep::after{content:"";position:absolute;width:12%;height:12%;border-radius:50%;background:#8e1010aa;top:26%;left:22%;box-shadow:42px 30px 0 #8e1010aa,12px 52px 0 #8e1010aa}
+.p1{width:90px;height:90px;left:3%;top:8%;animation-delay:-1s}.p2{width:54px;height:54px;left:46%;top:6%;animation-delay:-3s}.p3{width:120px;height:120px;right:-30px;top:48%;animation-delay:-2s}.p4{width:64px;height:64px;left:38%;bottom:6%;animation-delay:-4s}.p5{width:44px;height:44px;right:12%;top:8%;animation-delay:-5s}.p6{width:78px;height:78px;left:-24px;bottom:22%;animation-delay:-6s}.p7{width:36px;height:36px;left:58%;bottom:12%;animation-delay:-2.5s}
+.hero-logo{animation:floaty 8s ease-in-out infinite;--r:0deg}
+.hero-logo::after{content:"";position:absolute;inset:-6%;z-index:-2;border-radius:50%;background:conic-gradient(from 0deg,#d92323,#ff4a2e,#fff,#17171a,#d92323);filter:blur(34px);opacity:.55;animation:spin 10s linear infinite}
+.hero-logo img{box-shadow:0 22px 60px #d9232366,0 0 0 6px #fff}
+.status{backdrop-filter:blur(6px)}
+/* marquee */
+.marquee{overflow:hidden;background:var(--flow);background-size:320% 320%;animation:flow 9s ease infinite;transform:rotate(-1.4deg) scale(1.03);margin:-14px 0 14px;position:relative;z-index:2;box-shadow:0 10px 30px #d9232355,0 -4px 0 #17171a;padding:14px 0}
+.track{display:flex;width:max-content;animation:marq 26s linear infinite}
+.marquee span{display:flex;align-items:center;gap:30px;padding-right:30px;color:#fff;font:italic 700 34px/1 var(--script);white-space:nowrap;text-shadow:0 2px 0 #0003}
+.marquee i{width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 4px #d92323,0 0 0 3px #fff}
+/* cards: glare + glow */
+.card::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),#ffffff55,transparent 70%)}
+.card:hover::before{opacity:1}
+.card:hover{box-shadow:0 22px 50px #d9232366,0 0 0 3px #d92323}
+.card .cap{z-index:3}.card .mag{z-index:3}
+.gallery-sec{background:linear-gradient(135deg,#fff7f3,#ffe9e2,#fff7f3,#ffdcd2);background-size:300% 300%;animation:flow 18s ease infinite}
+.menu li:hover,.menu li:focus-visible{background:linear-gradient(90deg,#d923231c,#fff0)}
+.after-menu::after{animation:spin 14s linear infinite;border-style:dashed}
+.lb{background:radial-gradient(circle at 50% 40%,#3a0b0bee,#000f)}
+.top-in{position:relative}
+@media (max-width:860px){h1{font-size:clamp(76px,22vw,120px)}.brand{font-size:30px}.after-menu h3{font-size:54px}.price{font-size:68px}.marquee span{font-size:26px}.pep{opacity:.55}}
