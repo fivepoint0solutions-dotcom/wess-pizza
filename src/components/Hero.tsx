@@ -1,13 +1,10 @@
 import { TEL, PHONE, IMG } from '../data'
-import { useOpenStatus } from '../hooks'
 import Reveal from './Reveal'
 export default function Hero() {
-  const s = useOpenStatus()
   return (
     <div className="hero-bg">
     <section className="hero">
       <Reveal className="hero-copy">
-        <p className={`status ${s ? (s.open ? 'open' : 'closed') : ''}`}><i /><span>{s?.text ?? 'Takeout pizza in Cold Lake'}</span></p>
         <h1>WES'S <em>PIZZA</em></h1>
         <p className="tag">Where fresh is always better</p>
         <p className="lead">Takeout pizzas loaded the way they should be — from a classic Cheese or Pepperoni to Wes's Special and the fully Loaded. Buy one, get one free. Every night.</p>
