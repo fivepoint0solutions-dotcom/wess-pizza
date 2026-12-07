@@ -6,7 +6,6 @@ import Hero from './components/Hero'
 import Deal from './components/Deal'
 import Marquee from './components/Marquee'
 import Menu from './components/Menu'
-import Gallery from './components/Gallery'
 import Lightbox from './components/Lightbox'
 import { Pierogi, Visit, Footer } from './components/Rest'
 
@@ -23,7 +22,7 @@ export default function App() {
       <div className="progress" />
       <Header />
       <main id="top">
-        <Hero /><Marquee /><Deal /><Menu onOpen={openPhoto} /><Gallery onOpen={openPhoto} /><Pierogi /><Visit />
+        <Hero /><Marquee /><Deal /><Menu onOpen={openPhoto} /><Pierogi /><Visit />
       </main>
       <Footer />
       <div className={`sticky${show ? ' show' : ''}`} role="navigation" aria-label="Order">

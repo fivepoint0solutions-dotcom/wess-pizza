@@ -16,8 +16,8 @@ export const MENU: Item[] = [
   { slug: 'all-meat', name: 'All Meat', price: 42, desc: 'Sauce, ham, pepperoni, bacon, beef, mozzarella cheese' },
   { slug: 'loaded', name: 'Loaded', price: 45, tag: 'Everything On It', desc: 'Sauce, mushrooms, ham, pepperoni, beef, bacon, onion, green pepper, pineapple, chicken, fresh tomato' },
 ]
-// Gallery: Wes's Special leads, then grouped by backdrop so the grid reads as one set
-export const GALLERY = ['wes-special','cheese','hawaiian','bbq-chicken','vegetarian','pepperoni','canadien','all-meat','donair','garlic-bread','cheeseburger','bacon-chicken-ranch','loaded']
+// Photo viewer order follows the menu
+export const GALLERY = MENU.map(m => m.slug)
 export const bySlug = Object.fromEntries(MENU.map(m => [m.slug, m])) as Record<string, Item>
 export const altText = (m: Item) => `${m.name} pizza on a round board — ${m.desc.toLowerCase()}`
 // Cold Lake opening hours, Mountain time. 0 = Sunday.
